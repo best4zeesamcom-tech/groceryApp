@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "190189900060",
+    "project_id": "semesterproject-e3b81",
+    "storage_bucket": "semesterproject-e3b81.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:190189900060:android:bcfbad4b1b04415bccead9",
+        "android_client_info": {
+          "package_name": "com.example.semesterproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSsIkUfukaaLtbU8-QjL8INNdb0kNd8lM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
